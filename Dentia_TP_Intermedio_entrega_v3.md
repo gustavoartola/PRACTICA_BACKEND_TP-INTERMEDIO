@@ -179,15 +179,3 @@ Se adjuntan exportaciones de MongoDB Compass en JSON extendido. Los valores `Obj
 ### Nota sobre las contraseñas de prueba
 
 Para esta entrega intermedia, centrada en el diseño y la justificación del esquema de datos, los documentos de ejemplo de `usuarios` contienen contraseñas ficticias en texto plano, únicamente para ilustrar el campo `password`. No son credenciales reales ni se utilizarán en un entorno operativo. En la implementación del backend, las contraseñas se almacenarán mediante un hash de contraseña seguro con salt, nunca en texto plano. Los datos personales y de acceso publicados en el repositorio deberán ser exclusivamente de prueba.
-
-### Control de la entrega
-
-La consigna solicita de 3 a 5 documentos por colección. Se mantienen las exportaciones originales sin recortarlas ni inventar datos:
-
-- Faltan ejemplos de `consultas`, `consultorios` y `home`.
-- `sobre_mi` tiene 1 documento. `pacientes` (5) y `profesionales` (3) ya cumplen el rango solicitado.
-- `agendas` (10), `galerias` (8), `obras_sociales` (6), `personas` (10), `planes` (12) y `usuarios` (10) superan el rango solicitado.
-- Las referencias a `consultorios` de las historias clínicas no pueden verificarse contra un JSON de esa colección hasta incorporarlo. Al seleccionar ejemplos, deben conservarse los documentos referenciados.
-
----
-*Dentia · Diseño de base de datos MongoDB · Entrega intermedia*

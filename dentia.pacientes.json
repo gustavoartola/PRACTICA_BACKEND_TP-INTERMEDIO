@@ -1,0 +1,75 @@
+[{
+  "_id": {
+    "$oid": "6b0c326bcda4636e53d9e3e6"
+  },
+  "direccion": "Av. Rivadavia 4200, CABA",
+  "cobertura": {
+    "plan": {
+      "$oid": "6b0b83c13c4f7ff08b488c43"
+    },
+    "numero_afiliado": "OSDE-10001"
+  },
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e1"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0c326bcda4636e53d9e3e7"
+  },
+  "direccion": "Av. Cordoba 6520, CABA",
+  "cobertura": {
+    "plan": {
+      "$oid": "6b0b83c13c4f7ff08b488c3e"
+    },
+    "numero_afiliado": "OSE-20481"
+  },
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e2"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0cb53ca73dfc1ee2043bf7"
+  },
+  "persona": {
+    "$oid": "6b0cb422a73dfc1ee2043bf2"
+  },
+  "cobertura": {
+    "plan": {
+      "$oid": "6b0b83c13c4f7ff08b488c3d"
+    },
+    "numero_afiliado": "DEMO-10001"
+  },
+  "direccion": "Dirección ficticia 101, CABA"
+},
+{
+  "_id": {
+    "$oid": "6b0cb53ca73dfc1ee2043bf8"
+  },
+  "persona": {
+    "$oid": "6b0cb422a73dfc1ee2043bf3"
+  },
+  "cobertura": {
+    "plan": {
+      "$oid": "6b0b83c13c4f7ff08b488c3f"
+    },
+    "numero_afiliado": "DEMO-10002"
+  },
+  "direccion": "Dirección ficticia 202, CABA"
+},
+{
+  "_id": {
+    "$oid": "6b0cb53ca73dfc1ee2043bf9"
+  },
+  "persona": {
+    "$oid": "6b0cb422a73dfc1ee2043bf4"
+  },
+  "cobertura": {
+    "plan": {
+      "$oid": "6b0b83c13c4f7ff08b488c45"
+    },
+    "numero_afiliado": "DEMO-10003"
+  },
+  "direccion": "Dirección ficticia 303, CABA"
+}]

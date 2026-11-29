@@ -1,0 +1,96 @@
+[{
+  "_id": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e0"
+  },
+  "nombre": "Gastón",
+  "apellido": "Gonzaléz",
+  "dni": "20492286",
+  "email_contacto": "gaston.gonzalez@gmail.com",
+  "telefono": "(11) 1686-8641"
+},
+{
+  "_id": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e1"
+  },
+  "nombre": "Jorge",
+  "apellido": "Castro",
+  "dni": "21492286",
+  "email_contacto": "jorge.castro@gmail.com",
+  "telefono": "(11) 2286-2641"
+},
+{
+  "_id": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e2"
+  },
+  "nombre": "Mariana",
+  "apellido": "Correa",
+  "dni": "23492286",
+  "email_contacto": "mariana.correa@gmail.com",
+  "telefono": "(11) 2486-2641"
+},
+{
+  "_id": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e3"
+  },
+  "nombre": "Gustavo",
+  "apellido": "Artola",
+  "dni": "24492866"
+},
+{
+  "_id": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e4"
+  },
+  "nombre": "Maria",
+  "apellido": "Rodriguez",
+  "dni": "25492866"
+},
+{
+  "_id": {
+    "$oid": "6b0cb422a73dfc1ee2043bf0"
+  },
+  "dni": "90000001",
+  "apellido": "Ferrero",
+  "email_contacto": "lucia.ferrero@gmail.com",
+  "nombre": "Lucía",
+  "telefono": null
+},
+{
+  "_id": {
+    "$oid": "6b0cb422a73dfc1ee2043bf1"
+  },
+  "dni": "90000002",
+  "apellido": "Molina",
+  "email_contacto": "diego.molina@gmail.com",
+  "nombre": "Diego",
+  "telefono": null
+},
+{
+  "_id": {
+    "$oid": "6b0cb422a73dfc1ee2043bf2"
+  },
+  "dni": "90000003",
+  "apellido": "Pereyra",
+  "email_contacto": "camila.pereyra@gmail.com",
+  "nombre": "Camila",
+  "telefono": null
+},
+{
+  "_id": {
+    "$oid": "6b0cb422a73dfc1ee2043bf3"
+  },
+  "dni": "90000004",
+  "apellido": "Benitez",
+  "email_contacto": "nicolas.benitez@gmail.com",
+  "nombre": "Nicolás",
+  "telefono": null
+},
+{
+  "_id": {
+    "$oid": "6b0cb422a73dfc1ee2043bf4"
+  },
+  "dni": "90000005",
+  "apellido": "Rivas",
+  "email_contacto": "valentina.rivas@gmail.com",
+  "nombre": "Valentina",
+  "telefono": null
+}]

@@ -1,0 +1,56 @@
+[{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3a7"
+  },
+  "imagen": "01-frente-consultorio.avif",
+  "alt": "Frente del consultorio"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3a8"
+  },
+  "imagen": "02-sala-espera.avif",
+  "alt": "Sala de espera"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3a9"
+  },
+  "imagen": "03-consultorio-equipado.avif",
+  "alt": "Equipamiento"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3aa"
+  },
+  "imagen": "04-recepcion-paciente.avif",
+  "alt": "Recepción del paciente"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3ab"
+  },
+  "imagen": "05-equipamiento-odontologico.avif",
+  "alt": "Equipamiento odontológico"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3ac"
+  },
+  "imagen": "06-atencion-odontologica.avif",
+  "alt": "Atención odontológica"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3ad"
+  },
+  "imagen": "07-equipo-esterilizacion.avif",
+  "alt": "Equipo de esterilización"
+},
+{
+  "_id": {
+    "$oid": "6b0b8ec1cda4636e53d9e3ae"
+  },
+  "imagen": "08-sala-doctor.avif",
+  "alt": "Sala del doctor"
+}]

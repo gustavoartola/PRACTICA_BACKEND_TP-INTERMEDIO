@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6b0b8e68cda4636e53d9e3a2"
+  },
+  "nombre": "Diagnóstico Integral",
+  "descripcion": "Evaluación completa de tu salud bucal para detectar necesidades y definir el tratamiento más adecuado.",
+  "descripcion_completa": "El Diagnóstico Integral es el primer y más importante paso para garantizar la salud de tu boca a largo plazo. A través de una evaluación minuciosa de tus dientes, encías, articulaciones y tejidos bucales, identificamos no solo las afecciones visibles (como caries o inflamaciones), sino también posibles factores de riesgo que aún no generan síntomas.\n\nDurante la consulta realizaremos un análisis clínico detallado y, de ser necesario, tomaremos radiografías o estudios complementarios para obtener una visión precisa de tu estado de salud dental. Con estos resultados, diseñamos un plan de tratamiento personalizado, transparente y adaptado a tus necesidades y tiempos, asegurando que entiendas cada etapa antes de comenzar.",
+  "imagen": "01-diagnostico-integral.avif"
+},
+{
+  "_id": {
+    "$oid": "6b0b8e68cda4636e53d9e3a3"
+  },
+  "nombre": "Limpieza Dental",
+  "descripcion": "Eliminación profesional de placa y sarro para mantener dientes y encías saludables y prevenir enfermedades.",
+  "descripcion_completa": "La Limpieza Dental Profesional (o profilaxis) es el procedimiento fundamental para mantener una boca sana y prevenir problemas graves como la gingivitis y la periodontitis. Aunque mantengas una buena rutina de cepillado e hilo dental en casa, hay zonas de difícil acceso donde la placa bacteriana se mineraliza y se transforma en sarro, el cual solo puede ser eliminado con instrumental profesional.\n\nDurante la sesión, removemos minuciosamente el sarro y las manchas superficiales producidas por el café, el té o el cigarrillo. Además, realizamos un pulido dental para dejar la superficie de tus dientes lisa y suave, dificultando que las bacterias vuelvan a adherirse rápidamente, y aplicamos flúor para reforzar el esmalte.",
+  "imagen": "02-limpieza-dental.avif"
+},
+{
+  "_id": {
+    "$oid": "6b0b8e68cda4636e53d9e3a4"
+  },
+  "nombre": "Restauraciones Estéticas",
+  "descripcion": "Recuperamos dientes dañados o afectados por caries buscando conservar su función y apariencia natural.",
+  "descripcion_completa": "Aquí tienes las opciones de descripción ampliada para Restauraciones Estéticas, diseñadas para la sección de \"Más Información\":\n\nOpción 1: Enfocada en naturalidad y conservación (Recomendada)\n\"Las Restauraciones Estéticas (popularmente conocidas como arreglos o arreglos de resina) permiten reparar piezas dentales dañadas por caries, fracturas, desgastes o filtraciones de viejas amalgamas, devolviéndoles su anatomía y resistencia original. Utilizando resinas compuestas de última generación, logramos imitar con exactitud el color, la opacidad y la textura del diente natural, logrando que el arreglo sea completamente imperceptible.\n\nNuestro objetivo principal es la odontología mínimamente invasiva: eliminamos únicamente el tejido dañado conservando la mayor cantidad de estructura sana del diente. Luego, moldeamos y pulimos la resina fotopolimerizable en capas para devolverle a la pieza su función masticatoria y una apariencia limpia, armónica y libre de metales.",
+  "imagen": "04-restauraciones-esteticas.avif"
+},
+{
+  "_id": {
+    "$oid": "6b0b8e68cda4636e53d9e3a5"
+  },
+  "nombre": "Implantes dentales",
+  "descripcion": "Solución para reemplazar piezas dentales perdidas, recuperando funcionalidad, comodidad y estética.",
+  "descripcion_completa": "Los Implantes Dentales representan la solución más avanzada, segura y duradera para reemplazar una o varias piezas dentales ausentes. Consisten en pequeñas fijaciones de titanio de grado médico que se colocan en el hueso maxilar, actuando como la raíz natural del diente. Sobre esta base sólida se fija una corona hecha a medida que imita con absoluta precisión el color, la forma y la fuerza de un diente natural.\n\nA diferencia de las prótesis tradicionales, los implantes no requieren desgastar ni apoyar cargas sobre los dientes adyacentes sanos. Además, al integrarse con el hueso (proceso conocido como osteointegración), previenen la reabsorción y pérdida ósea facial, devolviéndote la capacidad de masticar con total confianza, hablar con seguridad y sonreír de manera completamente natural.",
+  "imagen": "05-implantes-dentales.avif"
+},
+{
+  "_id": {
+    "$oid": "6b0b8e68cda4636e53d9e3a6"
+  },
+  "nombre": "Tratamiento de Conducto.",
+  "descripcion": "Procedimiento destinado a conservar piezas dentales afectadas internamente y evitar su extracción cuando es posible.",
+  "descripcion_completa": "El Tratamiento de Conducto (o endodoncia) es el procedimiento indicado cuando la pulpa dental —el tejido blando interno donde se encuentran los nervios y vasos sanguíneos del diente— se inflama o infecta a causa de caries profundas, traumatismos o restauraciones desadaptadas. Su objetivo principal es eliminar el dolor de origen dental y limpiar la infección para salvar la pieza y evitar su extracción.\n\nDurante la intervención, removemos cuidadosamente el tejido pulpar afectado, desinfectamos minuciosamente los conductos radiculares y los sellamos herméticamente con materiales biocompatibles. De esta forma, conservas tu diente natural en boca, manteniendo la estética de tu sonrisa y la capacidad de masticar con normalidad sin necesidad de recurrir a prótesis o implantes.",
+  "imagen": "07-tratamiento-conductos.avif"
+}]

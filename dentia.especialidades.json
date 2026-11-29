@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "6b0b6b42e00dbfc335772c11"
+  },
+  "nombre": "Ortodoncia"
+},
+{
+  "_id": {
+    "$oid": "6b0b6b42e00dbfc335772c12"
+  },
+  "nombre": "Endodoncia"
+},
+{
+  "_id": {
+    "$oid": "6b0b6b42e00dbfc335772c13"
+  },
+  "nombre": "Periodoncia"
+},
+{
+  "_id": {
+    "$oid": "6b0b6b42e00dbfc335772c14"
+  },
+  "nombre": "Implantología"
+},
+{
+  "_id": {
+    "$oid": "6b0b6b42e00dbfc335772c15"
+  },
+  "nombre": "Odontopediatría"
+}]

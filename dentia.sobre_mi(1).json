@@ -1,0 +1,47 @@
+[{
+  "_id": {
+    "$oid": "6b0b9042cda4636e53d9e3b2"
+  },
+  "titulo": "Cuidar tu sonrisa es mi compromiso.modificado",
+  "descripcion": "Soy odontólogo graduado con más de 10 años de experiencia en atención integral. Mi objetivo es brindar tratamientos de calidad, personalizados y basados en la confianza, la prevención y el bienestar de cada paciente.",
+  "caracteristicas": [
+    {
+      "id": 1,
+      "titulo": "Atención personalizada.",
+      "descripcion": "Escucho tus necesidades y diseño el tratamiento ideal para vos."
+    },
+    {
+      "id": 2,
+      "titulo": "Calidad y seguridad.",
+      "descripcion": "Trabajo con tecnología avanzada y los más altos estándares de higiene."
+    },
+    {
+      "id": 3,
+      "titulo": "Acompañamiento cercano.",
+      "descripcion": "Te acompaño en cada etapa para que te sientas cómodo y tranquilo."
+    }
+  ],
+  "experiencia": [
+    {
+      "id": 1,
+      "valor": "10+",
+      "descripcion": "Años de experiencio."
+    },
+    {
+      "id": 2,
+      "valor": "5+",
+      "descripcion": "Posgrados en formación."
+    },
+    {
+      "id": 3,
+      "valor": "100%",
+      "descripcion": "Comprometido."
+    },
+    {
+      "id": 4,
+      "valor": "250+",
+      "descripcion": "Pacientes satisfechos."
+    }
+  ],
+  "imagen": "odontologo-sobre-mi.avif"
+}]

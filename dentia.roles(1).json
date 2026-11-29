@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b0b6062ce03e699340ed211"
+  },
+  "nombre": "admin"
+},
+{
+  "_id": {
+    "$oid": "6b0b6062ce03e699340ed212"
+  },
+  "nombre": "paciente"
+},
+{
+  "_id": {
+    "$oid": "6b0b6062ce03e699340ed213"
+  },
+  "nombre": "profesional"
+},
+{
+  "_id": {
+    "$oid": "6b0b6062ce03e699340ed214"
+  },
+  "nombre": "asistente"
+}]

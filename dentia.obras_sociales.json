@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "6b0b828f3c4f7ff08b488c37"
+  },
+  "nombre": "OSECAC"
+},
+{
+  "_id": {
+    "$oid": "6b0b828f3c4f7ff08b488c38"
+  },
+  "nombre": "OSDEPYM"
+},
+{
+  "_id": {
+    "$oid": "6b0b828f3c4f7ff08b488c39"
+  },
+  "nombre": "OSUTHGRA"
+},
+{
+  "_id": {
+    "$oid": "6b0b828f3c4f7ff08b488c3a"
+  },
+  "nombre": "PAMI"
+},
+{
+  "_id": {
+    "$oid": "6b0b828f3c4f7ff08b488c3b"
+  },
+  "nombre": "SWISS MEDICAL"
+},
+{
+  "_id": {
+    "$oid": "6b0b828f3c4f7ff08b488c3c"
+  },
+  "nombre": "MEDICUS"
+}]

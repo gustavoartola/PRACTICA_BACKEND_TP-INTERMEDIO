@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "6b0c4560cda4636e53d9e3fa"
+  },
+  "paciente": {
+    "$oid": "6b0c326bcda4636e53d9e3e6"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "turno": {
+    "$oid": "6b0c44dfcda4636e53d9e3f7"
+  },
+  "consultorio": {
+    "$oid": "6b0b8c8ecda4636e53d9e3a0"
+  },
+  "fecha_atencion": {
+    "$date": "2026-11-23T11:00:00.000Z"
+  },
+  "motivo": "Consulta inicial de ortodoncia",
+  "diagnostico": "Apiñamiento dental leve",
+  "tratamiento_realizado": "Evaluación clínica inicial",
+  "observaciones": "Se solicita estudio complementario."
+},
+{
+  "_id": {
+    "$oid": "6b0c4560cda4636e53d9e3fb"
+  },
+  "paciente": {
+    "$oid": "6b0c326bcda4636e53d9e3e7"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "turno": {
+    "$oid": "6b0c44dfcda4636e53d9e3f8"
+  },
+  "consultorio": {
+    "$oid": "6b0b8c8ecda4636e53d9e3a0"
+  },
+  "fecha_atencion": {
+    "$date": "2026-11-24T19:00:00.000Z"
+  },
+  "motivo": "Evaluación por sensibilidad dental",
+  "diagnostico": "Sensibilidad dental en evaluación",
+  "tratamiento_realizado": "Examen clínico",
+  "observaciones": "Se indica control posterior."
+},
+{
+  "_id": {
+    "$oid": "6b0c4560cda4636e53d9e3fc"
+  },
+  "paciente": {
+    "$oid": "6b0c326bcda4636e53d9e3e6"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "turno": {
+    "$oid": "6b0c44dfcda4636e53d9e3f9"
+  },
+  "consultorio": {
+    "$oid": "6b0b8c8ecda4636e53d9e3a0"
+  },
+  "fecha_atencion": {
+    "$date": "2026-11-25T12:00:00.000Z"
+  },
+  "motivo": "Control de ortodoncia",
+  "diagnostico": "Apiñamiento dental leve",
+  "tratamiento_realizado": "Control y revisión de estudios",
+  "observaciones": "Se conversan alternativas de tratamiento."
+}]

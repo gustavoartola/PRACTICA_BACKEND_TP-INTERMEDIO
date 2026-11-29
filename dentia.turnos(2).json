@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "6b0c44dfcda4636e53d9e3f7"
+  },
+  "paciente": {
+    "$oid": "6b0c326bcda4636e53d9e3e6"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "especialidad": {
+    "$oid": "6b0b6b42e00dbfc335772c11"
+  },
+  "fecha": "2026-11-23",
+  "hora": "08:00",
+  "motivo": "Consulta inicial de ortodoncia",
+  "estado": "atendido"
+},
+{
+  "_id": {
+    "$oid": "6b0c44dfcda4636e53d9e3f8"
+  },
+  "paciente": {
+    "$oid": "6b0c326bcda4636e53d9e3e7"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "especialidad": {
+    "$oid": "6b0b6b42e00dbfc335772c12"
+  },
+  "fecha": "2026-11-24",
+  "hora": "16:00",
+  "motivo": "Evaluación por sensibilidad dental",
+  "estado": "atendido"
+},
+{
+  "_id": {
+    "$oid": "6b0c44dfcda4636e53d9e3f9"
+  },
+  "paciente": {
+    "$oid": "6b0c326bcda4636e53d9e3e6"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "especialidad": {
+    "$oid": "6b0b6b42e00dbfc335772c11"
+  },
+  "fecha": "2026-11-25",
+  "hora": "09:00",
+  "motivo": "Control de ortodoncia",
+  "estado": "atendido"
+}]

@@ -1,0 +1,132 @@
+[{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c3d"
+  },
+  "nombre": "Plan Base",
+  "codigo": "OSECAC-BASE",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c37"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c3e"
+  },
+  "nombre": "Plan Superador",
+  "codigo": "OSECAC-SUP",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c37"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c3f"
+  },
+  "nombre": "Plan PyME 200",
+  "codigo": "OSDEPYM-200",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c38"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c40"
+  },
+  "nombre": "Plan PyME 400",
+  "codigo": "OSDEPYM-400",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c38"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c41"
+  },
+  "nombre": "Plan General",
+  "codigo": "OSUTHGRA-GEN",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c39"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c42"
+  },
+  "nombre": "Plan Integral",
+  "codigo": "OSUTHGRA-INT",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c39"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c43"
+  },
+  "nombre": "Plan Médico Asistencial",
+  "codigo": "PAMI-PMA",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c3a"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c44"
+  },
+  "nombre": "Plan Odontológico Plus",
+  "codigo": "PAMI-ODO",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c3a"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c45"
+  },
+  "nombre": "SMG02",
+  "codigo": "SM-02",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c3b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c46"
+  },
+  "nombre": "SMG20",
+  "codigo": "SM-20",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c3b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c47"
+  },
+  "nombre": "Plan Celeste",
+  "codigo": "MED-CEL",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c3c"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0b83c13c4f7ff08b488c48"
+  },
+  "nombre": "Plan Azul",
+  "codigo": "MED-AZU",
+  "activo": true,
+  "obra_social": {
+    "$oid": "6b0b828f3c4f7ff08b488c3c"
+  }
+}]

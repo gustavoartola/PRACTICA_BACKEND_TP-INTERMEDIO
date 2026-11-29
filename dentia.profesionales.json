@@ -1,0 +1,58 @@
+[{
+  "_id": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "matricula": "MN 12345",
+  "especialidades": [
+    {
+      "$oid": "6b0b6b42e00dbfc335772c11"
+    },
+    {
+      "$oid": "6b0b6b42e00dbfc335772c12"
+    }
+  ],
+  "imagen": "assets/img/sobremi/odontologo-sobre-mi.avif",
+  "redes": {
+    "linkedin": "https://www.linkedin.com/in/dentia.odontologia.demo",
+    "instagram": "https://www.instagram.com/dentia.odontologia.demo",
+    "facebook": "https://www.facebook.com/dentia.odontologia.demo"
+  },
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e0"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0cb515a73dfc1ee2043bf5"
+  },
+  "persona": {
+    "$oid": "6b0cb422a73dfc1ee2043bf0"
+  },
+  "especialidades": [
+    {
+      "$oid": "6b0b6b42e00dbfc335772c13"
+    }
+  ],
+  "imagen": null,
+  "matricula": "MN-DEMO-001",
+  "redes": {}
+},
+{
+  "_id": {
+    "$oid": "6b0cb515a73dfc1ee2043bf6"
+  },
+  "persona": {
+    "$oid": "6b0cb422a73dfc1ee2043bf1"
+  },
+  "especialidades": [
+    {
+      "$oid": "6b0b6b42e00dbfc335772c14"
+    },
+    {
+      "$oid": "6b0b6b42e00dbfc335772c15"
+    }
+  ],
+  "imagen": null,
+  "matricula": "MN-DEMO-002",
+  "redes": {}
+}]

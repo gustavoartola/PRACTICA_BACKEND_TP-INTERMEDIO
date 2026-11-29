@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3ed"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "lunes",
+  "desde": "08:00",
+  "hasta": "12:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3ee"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "lunes",
+  "desde": "16:00",
+  "hasta": "20:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3ef"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "martes",
+  "desde": "08:00",
+  "hasta": "12:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f0"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "martes",
+  "desde": "16:00",
+  "hasta": "20:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f1"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "miércoles",
+  "desde": "08:00",
+  "hasta": "12:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f2"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "miércoles",
+  "desde": "16:00",
+  "hasta": "20:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f3"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "jueves",
+  "desde": "08:00",
+  "hasta": "12:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f4"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "jueves",
+  "desde": "16:00",
+  "hasta": "20:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f5"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "viernes",
+  "desde": "08:00",
+  "hasta": "12:00",
+  "duracion_turno": 30
+},
+{
+  "_id": {
+    "$oid": "6b0c408fcda4636e53d9e3f6"
+  },
+  "profesional": {
+    "$oid": "6b0c2f1dcda4636e53d9e3e5"
+  },
+  "dia": "viernes",
+  "desde": "16:00",
+  "hasta": "20:00",
+  "duracion_turno": 30
+}]

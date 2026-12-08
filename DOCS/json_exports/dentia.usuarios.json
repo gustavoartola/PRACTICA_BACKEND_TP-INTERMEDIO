@@ -2,7 +2,7 @@
   "_id": {
     "$oid": "6b0c3c4bcda4636e53d9e3e8"
   },
-  "email": "gustavo.artola@gmail.com",
+  "email": "gustavo-ariel.artola@gmail.com",
   "password": "gustavo123",
   "roles": [
     {

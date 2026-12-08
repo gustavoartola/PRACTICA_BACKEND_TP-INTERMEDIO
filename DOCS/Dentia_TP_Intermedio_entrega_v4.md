@@ -18,36 +18,38 @@ El modelo de datos de Dentia se organiza en colecciones de MongoDB. Las relacion
 
 El diagrama presenta las colecciones con sus campos principales, tipos de datos y relaciones.
 
-**Diagrama — parte 1**
+**Diagrama actualizado — 08/12/2026**
 
-![Modelo de datos de Dentia, parte 1](dentia_data_modeling_28_11_2026_parte1.png)
-
-**Diagrama — parte 2**
-
-![Modelo de datos de Dentia, parte 2](dentia_data_modeling_28_11_2026_parte%202.png)
+![Modelo de datos de Dentia actualizado al 08/12/2026](images/dentia_08_12_2026.png)
 
 ### 2.1. Relaciones entre colecciones
 
-**Relación principal seleccionada:** Pacientes–Turnos (1:N). La entidad principal es pacientes y la entidad referenciada es turnos. Un paciente puede tener cero o múltiples turnos, mientras que cada turno corresponde a un único paciente. La relación se implementa mediante el campo turnos.paciente, de tipo ObjectId, que referencia a pacientes._id.
+**Relación principal seleccionada:** Turnos–Pacientes (N:1).
+La entidad principal es `turnos` y la entidad referenciada es `pacientes`. Cada turno corresponde a un único paciente, mientras que un paciente
+puede tener cero o múltiples turnos. La relación se implementa mediante el campo `turnos.paciente`, de tipo ObjectId, que referencia a `pacientes._id`.
 
 | Colecciones | Relación | Descripción |
 |---|---|---|
 | Pacientes–Personas | 1:1 | Cada paciente referencia exactamente una persona mediante `pacientes.persona`. Una persona puede tener cero o un perfil de paciente. |
 | Profesionales–Personas | 1:1 | Cada profesional referencia exactamente una persona mediante `profesionales.persona`. Una persona puede tener cero o un perfil profesional. |
-| Personas–Usuarios | 1:1 | Una persona puede tener cero o una cuenta de usuario. Cada usuario pertenece a exactamente una persona mediante `usuarios.persona`. |
+| Usuarios–Personas | 1:1 | Cada usuario referencia exactamente una persona mediante `usuarios.persona`. Una persona puede tener cero o una cuenta de usuario. |
 | Usuarios–Roles | N:M | Un usuario puede tener uno o varios roles, y un rol puede estar asignado a múltiples usuarios. Se implementa mediante el array `usuarios.roles`. |
 | Profesionales–Especialidades | N:M | Un profesional puede tener varias especialidades, y una especialidad puede estar asociada a varios profesionales. Se implementa mediante el array `profesionales.especialidades`. |
-| Planes–Pacientes | 1:N | Un plan puede estar asociado a varios pacientes mediante `pacientes.cobertura.plan`; un paciente puede no tener cobertura. |
-| Obras sociales–Planes | 1:N | Una obra social puede tener varios planes. Cada plan pertenece a una única obra social mediante `planes.obra_social`. |
-| Profesionales–Agendas | 1:N | Un profesional puede tener varios bloques de disponibilidad. Cada bloque referencia a un único profesional mediante `agendas.profesional`. |
-| Profesionales–Turnos | 1:N | Un profesional puede tener múltiples turnos. Cada turno referencia a un único profesional. |
-| Especialidades–Turnos | 1:N | Una especialidad puede estar asociada a múltiples turnos. Cada turno referencia a una única especialidad. |
-| Pacientes–Turnos | 1:N | Un paciente puede tener múltiples turnos. Cada turno referencia a un único paciente. |
-| Turnos–Historias clínicas | 1:1 | Un turno puede generar cero o un registro de atención clínica. Cada registro corresponde a un único turno mediante `historias_clinicas.turno`. |
-| Pacientes–Historias clínicas | 1:N | Un paciente puede tener múltiples registros de atención. Cada registro corresponde a un único paciente. |
-| Profesionales–Historias clínicas | 1:N | Un profesional puede realizar múltiples atenciones. Cada registro corresponde a un único profesional. |
-| Consultorios–Historias clínicas | 1:N | En un consultorio pueden realizarse múltiples atenciones. Cada registro identifica un único consultorio. |
-| Usuarios–Consultas | 1:N | Un usuario puede realizar cero o múltiples consultas. Una consulta puede referenciar a un usuario mediante `consultas.usuario` o no tener usuario asociado si se realiza sin iniciar sesión. |
+| Pacientes–Planes | N:1 | Cada paciente puede referenciar un plan mediante `pacientes.cobertura.plan` o no tener cobertura. Un plan puede estar asociado a múltiples pacientes. |
+| Planes–Obras sociales | N:1 | Cada plan referencia una única obra social mediante `planes.obra_social`. Una obra social puede tener varios planes. |
+| Agendas–Profesionales | N:1 | Cada bloque de disponibilidad referencia a un único profesional mediante `agendas.profesional`. Un profesional puede tener varios bloques de disponibilidad. |
+| Turnos–Profesionales | N:1 | Cada turno referencia a un único profesional mediante `turnos.profesional`. Un profesional puede tener múltiples turnos. |
+| Turnos–Especialidades | N:1 | Cada turno referencia a una única especialidad mediante `turnos.especialidad`. Una especialidad puede estar asociada a múltiples turnos. |
+| Turnos–Pacientes | N:1 | Cada turno referencia a un único paciente mediante `turnos.paciente`. Un paciente puede tener cero o múltiples turnos. |
+| Historias clínicas–Turnos | 1:1 | Cada registro de atención clínica referencia a un único turno mediante `historias_clinicas.turno`. Un turno puede generar cero o un registro de atención clínica. |
+| Historias clínicas–Pacientes | N:1 | Cada registro de atención referencia a un único paciente mediante `historias_clinicas.paciente`. Un paciente puede tener múltiples registros de atención. |
+| Historias clínicas–Profesionales | N:1 | Cada registro de atención referencia a un único profesional mediante `historias_clinicas.profesional`. Un profesional puede realizar múltiples atenciones. |
+| Historias clínicas–Consultorios | N:1 | Cada registro de atención referencia a un único consultorio mediante `historias_clinicas.consultorio`. En un consultorio pueden realizarse múltiples atenciones. |
+| Consultas–Usuarios | N:1 | Cada consulta puede referenciar a un usuario mediante `consultas.usuario` o no tener usuario asociado si se realiza sin iniciar sesión. Un usuario puede realizar cero o múltiples consultas. |
+
+
+NOTA: Las relaciones se presentan indicando en primer lugar la colección que contiene el campo de referencia y, en segundo lugar, la colección
+referenciada. La cardinalidad se expresa siguiendo ese mismo orden.
 
 ### 2.2. Decisiones de diseño
 
@@ -65,7 +67,17 @@ En el modelo de Dentia se utilizan referencias y datos embebidos según la relac
 
 ### 3.1. Datos referenciados
 
-**Pacientes–Turnos (1:N): entidad principal y entidad referenciada.** Se decidió almacenar los turnos en una colección independiente, en lugar de embeberlos en cada paciente, porque un paciente puede acumular múltiples turnos a lo largo del tiempo. Además, los turnos se crean, consultan y actualizan según su fecha, profesional, especialidad y estado. Mantenerlos en una colección separada permite consultar la agenda de turnos de distintos pacientes sin tener que recorrer los documentos de cada paciente. La relación se establece mediante turnos.paciente, que referencia a pacientes._id.
+**Turnos-Pacientes (N:1):** 
+
+- Entidad principal= Turnos.
+- Entidad Referenciada: Pacientes.
+
+Se utiliza una referencia desde la colección `turnos` hacia la colección `pacientes`, mediante el campo `paciente` de tipo ObjectId.
+
+Se decide no embeber los datos del paciente dentro de cada turno, ya que un mismo paciente puede tener múltiples turnos a lo largo del tiempo. Embeber sus datos generaría redundancia y posibles inconsistencias ante modificaciones posteriores.
+
+La referencia permite mantener una única fuente de información del paciente y recuperar sus datos cuando sea necesario.
+
 
 **Historias clínicas.** Los registros de atención se almacenan en una colección independiente porque un paciente puede acumular múltiples atenciones y estas deben poder consultarse por paciente, profesional o turno. Cada documento referencia al turno correspondiente. También conserva las referencias al paciente y al profesional para facilitar consultas directas; la aplicación será responsable de mantener su consistencia con el turno asociado.
 
@@ -98,6 +110,8 @@ Se proponen los siguientes índices para evitar registros duplicados, respaldar 
 | `especialidades` | `nombre` | Evitar especialidades duplicadas por nombre. |
 | `obras_sociales` | `nombre` | Evitar obras sociales duplicadas por nombre. |
 | `historias_clinicas` | `turno` | Garantizar que un turno tenga como máximo un registro de atención clínica. |
+| `turnos` | `paciente` | Optimiza la búsqueda de turnos por paciente. |
+| `turnos` | `profesional`, `fecha_hora` | Compuesto único | Optimiza las búsquedas por profesional y fecha, evitando la asignación de turnos con el mismo horario de inicio para un mismo profesional. |
 
 ```javascript
 // 1. Personas: DNI único
@@ -129,6 +143,13 @@ db.obras_sociales.createIndex({ nombre: 1 }, { unique: true })
 
 // 10. Historias clínicas: como máximo una atención por turno
 db.historias_clinicas.createIndex({ turno: 1 }, { unique: true })
+
+// 11. Turnos: optimiza la búsqueda de turnos por paciente
+db.turnos.createIndex({ paciente: 1 })
+
+// 12. Turnos: Evita la asignación de múltiples turnos a un mismo profesional para la misma fecha_hora.
+db.turnos.createIndex({ profesional: 1, fecha_hora: 1},{unique: true})
+
 ```
 
 ### 4.2. Índices para consultas
@@ -161,20 +182,42 @@ Se adjuntan exportaciones de MongoDB Compass en JSON extendido. Los valores `Obj
 
 | Colección | Archivo JSON | Cantidad |
 |---|---|---:|
-| `agendas` | [Ver JSON](dentia.agendas.json) | 10 |
-| `especialidades` | [Ver JSON](dentia.especialidades.json) | 5 |
-| `galerias` | [Ver JSON](dentia.galerias.json) | 8 |
-| `historias_clinicas` | [Ver JSON](dentia.historias_clinicas.json) | 3 |
-| `obras_sociales` | [Ver JSON](dentia.obras_sociales.json) | 6 |
-| `pacientes` | [Ver JSON](dentia.pacientes.json) | 5 |
-| `personas` | [Ver JSON](dentia.personas.json) | 10 |
-| `planes` | [Ver JSON](dentia.planes.json) | 12 |
-| `profesionales` | [Ver JSON](dentia.profesionales.json) | 3 |
-| `roles` | [Ver JSON](dentia.roles%281%29.json) | 4 |
-| `sobre_mi` | [Ver JSON](dentia.sobre_mi%281%29.json) | 1 |
-| `tratamientos` | [Ver JSON](dentia.tratamientos.json) | 5 |
-| `turnos` | [Ver JSON](dentia.turnos%282%29.json) | 3 |
-| `usuarios` | [Ver JSON](dentia.usuarios.json) | 10 |
+| `agendas` | dentia.agendas.json | 10 |
+| `consultas` | dentia.consultas.json | 5 |
+| `consultorios` | dentia.consultorios.json | 1 |
+| `especialidades` | dentia.especialidades.json | 5 |
+| `galerias` | dentia.galerias.json | 5 |
+| `historias_clinicas` | dentia.historias_clinicas.json | 3 |
+| `home` | dentia.home.json | 1 |
+| `obras_sociales` | dentia.obras_sociales.json | 5 |
+| `pacientes` | dentia.pacientes.json | 5 |
+| `personas` | dentia.personas.json | 10 |
+| `planes` | dentia.planes.json | 5 |
+| `profesionales` | dentia.profesionales.json | 3 |
+| `roles` | dentia.roles.json | 4 |
+| `sobre_mi` | dentia.sobre_mi.json | 1 |
+| `tratamientos` | dentia.tratamientos.json | 5 |
+| `turnos` | dentia.turnos.json | 3 |
+| `usuarios` | dentia.usuarios.json | 5 |
+| **Total** | **17 colecciones** | **76** |
+
+
+### Justificación de excepciones en la cantidad de documentos
+
+Si bien la consigna establece la incorporación de entre 3 y 5 documentos por colección, se contemplan determinadas excepciones fundamentadas en las características funcionales del sistema y la integridad referencial del modelo.
+
+- **personas (10 documentos):** centraliza los datos de identidad de pacientes, profesionales y usuarios. La cantidad de documentos responde a las necesidades de las entidades relacionadas.
+
+- **home (1 documento):** almacena el contenido de la página principal del sitio web. Debido a su naturaleza, se utiliza un único documento para representar la configuración de esta sección.
+
+- **sobre_mi (1 documento):** almacena el contenido institucional de la sección de presentación profesional del sitio web. Al tratarse de una sección única, no requiere múltiples documentos.
+
+- **consultorios (1 documento):** el escenario funcional representado contempla actualmente un único establecimiento odontológico. No obstante, el modelo permite incorporar múltiples consultorios sin necesidad de modificar su estructura.
+
+- **agendas (10 documentos):** representa la disponibilidad semanal de un profesional, distribuida de lunes a viernes en dos franjas horarias diarias. La cantidad de documentos permite representar una agenda semanal completa y funcional.
+
+Para las restantes colecciones se procura respetar el rango de 3 a 5 documentos solicitado en la consigna.
+
 
 ### Nota sobre las contraseñas de prueba
 

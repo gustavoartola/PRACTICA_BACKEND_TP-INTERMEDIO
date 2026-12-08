@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "6b0b8fbdcda4636e53d9e3b1"
+  },
+  "subtitulo": "Cuidamos tu salud, transformamos sonrisas.modificado",
+  "titulo": "Odontología Integral",
+  "descripcion": "Atención personalizada con tecnología de vanguardia para tu bienestar",
+  "imagenes": {
+    "escritorio": "hero-dental-desktop-1920x1080.avif",
+    "tablet": "hero-dental-tablet-1200x900.avif",
+    "movil": "hero-dental-mobile-750x1000.avif"
+  }
+}]

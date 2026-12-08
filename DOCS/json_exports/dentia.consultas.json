@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "6b18030c099526a5733540a1"
+  },
+  "asunto": "Control de ortodoncia",
+  "email": "jorge.castro@gmail.com",
+  "es_paciente": "si",
+  "fecha": {
+    "$date": "2026-12-01T13:00:00.000Z"
+  },
+  "mensaje": "Quisiera coordinar un control de ortodoncia.",
+  "motivo": "Turnos",
+  "nombre_apellido": "Jorge Castro",
+  "telefono": "(11) 2286-2641",
+  "usuario": {
+    "$oid": "6b0c3c4bcda4636e53d9e3eb"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b18030c099526a5733540a2"
+  },
+  "asunto": "Cobertura odontológica",
+  "email": "mariana.correa@gmail.com",
+  "es_paciente": "si",
+  "fecha": {
+    "$date": "2026-12-02T14:30:00.000Z"
+  },
+  "mensaje": "¿Mi obra social cubre la limpieza dental?",
+  "motivo": "Obras sociales",
+  "nombre_apellido": "Mariana Correa",
+  "telefono": "(11) 2486-2641",
+  "usuario": {
+    "$oid": "6b0c3c4bcda4636e53d9e3ec"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b18030c099526a5733540a3"
+  },
+  "asunto": "Disponibilidad de turnos",
+  "email": "camila.pereyra@gmail.com",
+  "es_paciente": "si",
+  "fecha": {
+    "$date": "2026-12-03T15:00:00.000Z"
+  },
+  "mensaje": "Quisiera consultar la disponibilidad de turnos.",
+  "motivo": "Turnos",
+  "nombre_apellido": "Camila Pereyra",
+  "telefono": "",
+  "usuario": null
+},
+{
+  "_id": {
+    "$oid": "6b18030c099526a5733540a4"
+  },
+  "asunto": "Información sobre implantes",
+  "email": "martin.lopez@example.com",
+  "es_paciente": "no",
+  "fecha": {
+    "$date": "2026-12-04T16:00:00.000Z"
+  },
+  "mensaje": "Quisiera recibir información sobre implantes dentales.",
+  "motivo": "Tratamientos",
+  "nombre_apellido": "Martín López",
+  "telefono": "1100000001",
+  "usuario": null
+},
+{
+  "_id": {
+    "$oid": "6b18030c099526a5733540a5"
+  },
+  "asunto": "Atención particular",
+  "email": "laura.mendez@example.com",
+  "es_paciente": "no",
+  "fecha": {
+    "$date": "2026-12-05T17:30:00.000Z"
+  },
+  "mensaje": "¿Atienden pacientes particulares sin obra social?",
+  "motivo": "Consultas generales",
+  "nombre_apellido": "Laura Méndez",
+  "telefono": "1100000002",
+  "usuario": null
+}]

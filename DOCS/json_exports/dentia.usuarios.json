@@ -1,0 +1,75 @@
+[{
+  "_id": {
+    "$oid": "6b0c3c4bcda4636e53d9e3e8"
+  },
+  "email": "gustavo.artola@gmail.com",
+  "password": "gustavo123",
+  "roles": [
+    {
+      "$oid": "6b0b6062ce03e699340ed211"
+    }
+  ],
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e3"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0c3c4bcda4636e53d9e3e9"
+  },
+  "email": "maria.rodriguez@gmail.com",
+  "password": "maria123",
+  "roles": [
+    {
+      "$oid": "6b0b6062ce03e699340ed214"
+    }
+  ],
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e4"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0c3c4bcda4636e53d9e3ea"
+  },
+  "email": "gaston.gonzalez@gmail.com",
+  "password": "gaston123",
+  "roles": [
+    {
+      "$oid": "6b0b6062ce03e699340ed213"
+    }
+  ],
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e0"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0c3c4bcda4636e53d9e3eb"
+  },
+  "email": "jorge.castro@gmail.com",
+  "password": "jorge123",
+  "roles": [
+    {
+      "$oid": "6b0b6062ce03e699340ed212"
+    }
+  ],
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e1"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0c3c4bcda4636e53d9e3ec"
+  },
+  "email": "mariana.correa@gmail.com",
+  "password": "mariana123",
+  "roles": [
+    {
+      "$oid": "6b0b6062ce03e699340ed212"
+    }
+  ],
+  "persona": {
+    "$oid": "6b0c2ba4cda4636e53d9e3e2"
+  }
+}]

@@ -27,10 +27,4 @@
     "$oid": "6b0b828f3c4f7ff08b488c3b"
   },
   "nombre": "SWISS MEDICAL"
-},
-{
-  "_id": {
-    "$oid": "6b0b828f3c4f7ff08b488c3c"
-  },
-  "nombre": "MEDICUS"
 }]

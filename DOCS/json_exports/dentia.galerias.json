@@ -32,25 +32,4 @@
   },
   "imagen": "05-equipamiento-odontologico.avif",
   "alt": "Equipamiento odontológico"
-},
-{
-  "_id": {
-    "$oid": "6b0b8ec1cda4636e53d9e3ac"
-  },
-  "imagen": "06-atencion-odontologica.avif",
-  "alt": "Atención odontológica"
-},
-{
-  "_id": {
-    "$oid": "6b0b8ec1cda4636e53d9e3ad"
-  },
-  "imagen": "07-equipo-esterilizacion.avif",
-  "alt": "Equipo de esterilización"
-},
-{
-  "_id": {
-    "$oid": "6b0b8ec1cda4636e53d9e3ae"
-  },
-  "imagen": "08-sala-doctor.avif",
-  "alt": "Sala del doctor"
 }]

@@ -11,10 +11,11 @@
   "especialidad": {
     "$oid": "6b0b6b42e00dbfc335772c11"
   },
-  "fecha": "2026-11-23",
-  "hora": "08:00",
   "motivo": "Consulta inicial de ortodoncia",
-  "estado": "atendido"
+  "estado": "atendido",
+  "fecha_hora": {
+    "$date": "2026-11-23T11:00:00.000Z"
+  }
 },
 {
   "_id": {
@@ -29,10 +30,11 @@
   "especialidad": {
     "$oid": "6b0b6b42e00dbfc335772c12"
   },
-  "fecha": "2026-11-24",
-  "hora": "16:00",
   "motivo": "Evaluación por sensibilidad dental",
-  "estado": "atendido"
+  "estado": "atendido",
+  "fecha_hora": {
+    "$date": "2026-11-24T19:00:00.000Z"
+  }
 },
 {
   "_id": {
@@ -47,8 +49,9 @@
   "especialidad": {
     "$oid": "6b0b6b42e00dbfc335772c11"
   },
-  "fecha": "2026-11-25",
-  "hora": "09:00",
   "motivo": "Control de ortodoncia",
-  "estado": "atendido"
+  "estado": "atendido",
+  "fecha_hora": {
+    "$date": "2026-11-25T12:00:00.000Z"
+  }
 }]

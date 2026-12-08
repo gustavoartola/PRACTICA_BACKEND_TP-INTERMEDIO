@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "6b0b8c8ecda4636e53d9e3a0"
+  },
+  "nombre": "Dentia Total - 1",
+  "direccion": "Av. Leandro N Alem 2050 , CABA",
+  "telefono": "(11) 3565-5864",
+  "email": "contacto@dentia.com",
+  "activo": true,
+  "horario_atencion": "Lunes a viernes de 8 a 12hrs. y de 14 a 20hrs."
+}]
